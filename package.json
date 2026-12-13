@@ -1,0 +1,1 @@
+{"name":"diff-diff-2026","private":true,"type":"module","scripts":{"render":"node scripts/render.mjs","export":"node scripts/export_panels.mjs"},"devDependencies":{"playwright":"^1.66.0"}}

@@ -1,0 +1,181 @@
+{
+  "params": {
+    "nUnits": 120,
+    "T": 12,
+    "firstCohort": 2,
+    "spread": 3,
+    "neverShare": 0.1,
+    "jump": 0.25,
+    "growth": 1,
+    "noise": 0.5,
+    "seed": 7
+  },
+  "twfe": -0.4500266380597073,
+  "cs": [
+    {
+      "e": -7,
+      "effect": -0.1953197570313432,
+      "isReference": false
+    },
+    {
+      "e": -6,
+      "effect": 0.17049265482447662,
+      "isReference": false
+    },
+    {
+      "e": -5,
+      "effect": 0.3543806131423639,
+      "isReference": false
+    },
+    {
+      "e": -4,
+      "effect": -0.14821786310192056,
+      "isReference": false
+    },
+    {
+      "e": -3,
+      "effect": -0.05413785887671743,
+      "isReference": false
+    },
+    {
+      "e": -2,
+      "effect": 0.027774909660985045,
+      "isReference": false
+    },
+    {
+      "e": -1,
+      "effect": 0,
+      "isReference": true
+    },
+    {
+      "e": 0,
+      "effect": 0.16117683957376733,
+      "isReference": false
+    },
+    {
+      "e": 1,
+      "effect": 1.317251228986423,
+      "isReference": false
+    },
+    {
+      "e": 2,
+      "effect": 2.175299818225648,
+      "isReference": false
+    },
+    {
+      "e": 3,
+      "effect": 3.04924736787218,
+      "isReference": false
+    },
+    {
+      "e": 4,
+      "effect": 4.276813100126992,
+      "isReference": false
+    },
+    {
+      "e": 5,
+      "effect": 4.874745874270338,
+      "isReference": false
+    },
+    {
+      "e": 6,
+      "effect": 5.984046548027158,
+      "isReference": false
+    },
+    {
+      "e": 7,
+      "effect": 7.09736589464519,
+      "isReference": false
+    },
+    {
+      "e": 8,
+      "effect": 7.95861477499425,
+      "isReference": false
+    },
+    {
+      "e": 9,
+      "effect": 9.232884480099013,
+      "isReference": false
+    },
+    {
+      "e": 10,
+      "effect": 10.160533514124754,
+      "isReference": false
+    }
+  ],
+  "truth": [
+    {
+      "e": -7,
+      "effect": 0
+    },
+    {
+      "e": -6,
+      "effect": 0
+    },
+    {
+      "e": -5,
+      "effect": 0
+    },
+    {
+      "e": -4,
+      "effect": 0
+    },
+    {
+      "e": -3,
+      "effect": 0
+    },
+    {
+      "e": -2,
+      "effect": 0
+    },
+    {
+      "e": -1,
+      "effect": 0
+    },
+    {
+      "e": 0,
+      "effect": 0.25
+    },
+    {
+      "e": 1,
+      "effect": 1.25
+    },
+    {
+      "e": 2,
+      "effect": 2.25
+    },
+    {
+      "e": 3,
+      "effect": 3.25
+    },
+    {
+      "e": 4,
+      "effect": 4.25
+    },
+    {
+      "e": 5,
+      "effect": 5.25
+    },
+    {
+      "e": 6,
+      "effect": 6.25
+    },
+    {
+      "e": 7,
+      "effect": 7.25
+    },
+    {
+      "e": 8,
+      "effect": 8.25
+    },
+    {
+      "e": 9,
+      "effect": 9.25
+    },
+    {
+      "e": 10,
+      "effect": 10.25
+    }
+  ],
+  "trueOverall": 4.125
+}

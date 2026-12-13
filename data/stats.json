@@ -1,0 +1,412 @@
+{
+  "as_of": "2026-12-13",
+  "library_commit": "642c7ba7",
+  "pypi": {
+    "releases_2026": 87,
+    "latest_version": "4.1.0",
+    "milestones": {
+      "0.1.0": "2026-01-02",
+      "1.0.0": "2026-01-04",
+      "2.0.0": "2026-01-12",
+      "3.0.0": "2026-04-07",
+      "4.0.0": "2026-11-02",
+      "4.1.0": "2026-11-27"
+    }
+  },
+  "pepy": {
+    "badge": "452k",
+    "value": 452000
+  },
+  "pypistats_recent": {
+    "last_day": 108,
+    "last_month": 13282,
+    "last_week": 2366
+  },
+  "github": {
+    "stars": 418,
+    "forks": 57,
+    "repo_created": "2026-01-01T21:27:51Z",
+    "star_milestones": {
+      "1": "2026-01-03",
+      "100": "2026-02-20",
+      "200": "2026-05-11",
+      "300": "2026-07-11",
+      "400": "2026-10-04"
+    },
+    "stars_cumulative": [
+      {
+        "month": "2026-01",
+        "stars": 80
+      },
+      {
+        "month": "2026-02",
+        "stars": 108
+      },
+      {
+        "month": "2026-03",
+        "stars": 132
+      },
+      {
+        "month": "2026-04",
+        "stars": 165
+      },
+      {
+        "month": "2026-05",
+        "stars": 248
+      },
+      {
+        "month": "2026-06",
+        "stars": 275
+      },
+      {
+        "month": "2026-07",
+        "stars": 367
+      },
+      {
+        "month": "2026-08",
+        "stars": 386
+      },
+      {
+        "month": "2026-09",
+        "stars": 397
+      },
+      {
+        "month": "2026-10",
+        "stars": 412
+      },
+      {
+        "month": "2026-11",
+        "stars": 416
+      },
+      {
+        "month": "2026-12",
+        "stars": 418
+      }
+    ],
+    "merged_prs": 866,
+    "external_contributors_merged": [
+      "chenyangsu",
+      "gorgeousfish",
+      "ilgrad",
+      "shawcharles",
+      "wenddymacro"
+    ],
+    "external_pr_authors": 8,
+    "external_issues": 17
+  },
+  "repo": {
+    "tests": 13115,
+    "tutorials": 35,
+    "cited_works": 103,
+    "estimator_classes": 28,
+    "estimator_class_names": [
+      "BaconDecomposition",
+      "CallawaySantAnna",
+      "ChaisemartinDHaultfoeuille",
+      "ChangesInChanges",
+      "ContinuousDiD",
+      "DMLDiD",
+      "DifferenceInDifferences",
+      "DurationDiD",
+      "EfficientDiD",
+      "HeterogeneousAdoptionDiD",
+      "HonestDiD",
+      "ImputationDiD",
+      "LPDiD",
+      "LWDiD",
+      "PreTrendsPower",
+      "RDDensityTest",
+      "RDPlot",
+      "RegressionDiscontinuity",
+      "SpilloverDiD",
+      "StackedDiD",
+      "SunAbraham",
+      "SyntheticControl",
+      "SyntheticDiD",
+      "TROP",
+      "TripleDifference",
+      "TwoStageDiD",
+      "TwoWayFixedEffects",
+      "WooldridgeDiD"
+    ],
+    "r_oracle_packages": [
+      "DIDHAD",
+      "DIDmultiplegtDYN",
+      "HonestDiD",
+      "Synth",
+      "YatchewTest",
+      "bacondecomp",
+      "badcontrols",
+      "cbwsdid",
+      "clubSandwich",
+      "conleyreg",
+      "did",
+      "did2s",
+      "didimputation",
+      "estimatr",
+      "etwfe",
+      "fixest",
+      "fwildclusterboot",
+      "lpdid",
+      "nprobust",
+      "pretrends",
+      "ptetools",
+      "qte",
+      "quantreg",
+      "rddensity",
+      "rdrobust",
+      "sandwich",
+      "survey",
+      "synthdid",
+      "triplediff",
+      "twfeweights"
+    ],
+    "stata_do_files": 7
+  },
+  "frontier_methods": {
+    "source": "diff_diff/guides/llms.txt catalog citations dated 2024-2026",
+    "items": [
+      {
+        "name": "Imputation DiD",
+        "cite": "Borusyak, Jaravel & Spiess",
+        "year": 2024
+      },
+      {
+        "name": "Continuous DiD",
+        "cite": "Callaway, Goodman-Bacon & Sant'Anna",
+        "year": 2024
+      },
+      {
+        "name": "Stacked DiD",
+        "cite": "Wing, Freedman & Hollingsworth",
+        "year": 2024
+      },
+      {
+        "name": "Efficient DiD",
+        "cite": "Chen, Sant'Anna & Xie",
+        "year": 2025
+      },
+      {
+        "name": "Staggered triple differences",
+        "cite": "Ortiz-Villavicencio & Sant'Anna",
+        "year": 2025
+      },
+      {
+        "name": "TROP",
+        "cite": "Athey, Imbens, Qu & Viviano",
+        "year": 2025
+      },
+      {
+        "name": "Local Projections DiD",
+        "cite": "Dube, Girardi, Jorda & Taylor",
+        "year": 2025
+      },
+      {
+        "name": "Rolling-transformation DiD",
+        "cite": "Lee & Wooldridge",
+        "year": 2025
+      },
+      {
+        "name": "TWFE weight diagnostics",
+        "cite": "Baker et al.",
+        "year": 2025
+      },
+      {
+        "name": "Heterogeneous adoption DiD",
+        "cite": "de Chaisemartin, Ciccia, D'Haultfoeuille & Knau",
+        "year": 2026
+      },
+      {
+        "name": "Duration DiD",
+        "cite": "Deaner & Ku",
+        "year": 2026
+      },
+      {
+        "name": "Bad controls",
+        "cite": "Caetano, Callaway, Payne & Sant'Anna",
+        "year": 2026
+      }
+    ]
+  },
+  "speed": {
+    "source": "docs/benchmarks.rst (Key Observations)",
+    "sdid": {
+      "low": 18,
+      "high": 55,
+      "vs": "R synthdid",
+      "engine": "Rust backend",
+      "note": "matched 200-replication placebo variance"
+    },
+    "cs": {
+      "low": 4.6,
+      "high": 15.5,
+      "vs": "R did",
+      "engine": "vectorized Python",
+      "note": "grows with scale; 15.5x at 10k units, exact SE parity"
+    }
+  },
+  "demo_flip": {
+    "params": {
+      "nUnits": 120,
+      "T": 12,
+      "firstCohort": 2,
+      "spread": 3,
+      "neverShare": 0.1,
+      "jump": 0.25,
+      "growth": 1,
+      "noise": 0.5,
+      "seed": 7
+    },
+    "twfe": -0.4500266380597108,
+    "true_overall": 4.125,
+    "cs": [
+      {
+        "e": -7,
+        "effect": -0.19531975703134286
+      },
+      {
+        "e": -6,
+        "effect": 0.17049265482447706
+      },
+      {
+        "e": -5,
+        "effect": 0.35438061314236413
+      },
+      {
+        "e": -4,
+        "effect": -0.14821786310192042
+      },
+      {
+        "e": -3,
+        "effect": -0.05413785887671735
+      },
+      {
+        "e": -2,
+        "effect": 0.027774909660985142
+      },
+      {
+        "e": -1,
+        "effect": 0.0
+      },
+      {
+        "e": 0,
+        "effect": 0.16117683957376747
+      },
+      {
+        "e": 1,
+        "effect": 1.3172512289864229
+      },
+      {
+        "e": 2,
+        "effect": 2.175299818225648
+      },
+      {
+        "e": 3,
+        "effect": 3.049247367872179
+      },
+      {
+        "e": 4,
+        "effect": 4.276813100126992
+      },
+      {
+        "e": 5,
+        "effect": 4.874745874270337
+      },
+      {
+        "e": 6,
+        "effect": 5.984046548027157
+      },
+      {
+        "e": 7,
+        "effect": 7.097365894645191
+      },
+      {
+        "e": 8,
+        "effect": 7.958614774994252
+      },
+      {
+        "e": 9,
+        "effect": 9.232884480099015
+      },
+      {
+        "e": 10,
+        "effect": 10.160533514124754
+      }
+    ],
+    "truth": [
+      {
+        "e": -7,
+        "effect": 0
+      },
+      {
+        "e": -6,
+        "effect": 0
+      },
+      {
+        "e": -5,
+        "effect": 0
+      },
+      {
+        "e": -4,
+        "effect": 0
+      },
+      {
+        "e": -3,
+        "effect": 0
+      },
+      {
+        "e": -2,
+        "effect": 0
+      },
+      {
+        "e": -1,
+        "effect": 0
+      },
+      {
+        "e": 0,
+        "effect": 0.25
+      },
+      {
+        "e": 1,
+        "effect": 1.25
+      },
+      {
+        "e": 2,
+        "effect": 2.25
+      },
+      {
+        "e": 3,
+        "effect": 3.25
+      },
+      {
+        "e": 4,
+        "effect": 4.25
+      },
+      {
+        "e": 5,
+        "effect": 5.25
+      },
+      {
+        "e": 6,
+        "effect": 6.25
+      },
+      {
+        "e": 7,
+        "effect": 7.25
+      },
+      {
+        "e": 8,
+        "effect": 8.25
+      },
+      {
+        "e": 9,
+        "effect": 9.25
+      },
+      {
+        "e": 10,
+        "effect": 10.25
+      }
+    ],
+    "source": "diff-diff BaconDecomposition.twfe_estimate + CallawaySantAnna(never_treated, universal).aggregate('event_study')"
+  }
+}

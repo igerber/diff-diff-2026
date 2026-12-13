@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><link rel="icon" href="data:,">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+  body { margin: 0; }
+  .og { width: 1200px; height: 627px; background: radial-gradient(700px 500px at 100% 0%, rgba(26,176,162,0.14), transparent 60%), var(--bg); color: var(--ink); display: grid; grid-template-columns: 1fr 470px; gap: 40px; padding: 64px 72px; box-sizing: border-box; font-family: var(--body); }
+  .og .kicker { font-size: 22px; margin-bottom: 20px; }
+  .og h1 { font: 800 104px/0.92 var(--display); letter-spacing: -0.035em; }
+  .og p { font: 400 26px/1.4 var(--body); color: var(--ink-2); margin-top: 24px; }
+  .og .u { font: 500 22px/1 var(--mono); color: var(--accent-ink); margin-top: 34px; }
+  .og .art { align-self: center; }
+</style></head>
+<body><div class="og" id="og"><div><div class="kicker">diff-diff &middot; year one</div><h1>2026,<br><span class="accent">Identified.</span></h1><p>A year of modern Difference-in-Differences, in&nbsp;Python.</p><div class="u">pip install diff-diff</div></div><div class="art" id="art"></div></div>
+<script type="module">
+  import { eventStudy } from "../shared/charts.js";
+  const s = await (await fetch("../data/stats.json")).json();
+  document.getElementById("art").innerHTML = eventStudy(s.demo_flip, { eMin: -6, eMax: 9, labels: true, w: 640, h: 560 });
+  await document.fonts.ready; document.body.dataset.ready = "1";
+</script></body></html>

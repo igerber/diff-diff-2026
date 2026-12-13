@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>2026, Identified - carousel</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../shared/style.css">
+<style>
+  body { background: #000; }
+  .slide { margin: 0 auto 40px; }
+  @media print { body { background: none; } .slide { margin: 0; break-after: page; } @page { size: 1080px 1350px; margin: 0; } }
+</style>
+</head>
+<body>
+<main id="deck"></main>
+<script type="module">
+  import { buildCards } from "../shared/content.js";
+  const stats = await (await fetch("../data/stats.json")).json();
+  const { cards } = buildCards(stats);
+  const total = String(cards.length).padStart(2, "0");
+  document.getElementById("deck").innerHTML = cards.map((c, i) => `
+    <section class="slide" id="${c.id}">
+      <div class="top"><span class="mark"><b>diff-diff</b></span><span>2026, Identified &middot; ${String(i + 1).padStart(2, "0")}/${total}</span></div>
+      <div class="body">${c.html}</div>
+      ${c.foot ? `<div class="foot">${c.foot}</div>` : ""}
+    </section>`).join("");
+  await document.fonts.ready;
+  document.body.dataset.ready = "1";
+</script>
+</body>
+</html>

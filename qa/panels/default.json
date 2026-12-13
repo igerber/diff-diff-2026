@@ -1,0 +1,181 @@
+{
+  "params": {
+    "nUnits": 120,
+    "T": 12,
+    "firstCohort": 3,
+    "spread": 3,
+    "neverShare": 0.3,
+    "jump": 1,
+    "growth": 0.3,
+    "noise": 0.5,
+    "seed": 7
+  },
+  "twfe": 1.3264151333942291,
+  "cs": [
+    {
+      "e": -8,
+      "effect": -0.14331303546281404,
+      "isReference": false
+    },
+    {
+      "e": -7,
+      "effect": -0.0008420896344616402,
+      "isReference": false
+    },
+    {
+      "e": -6,
+      "effect": 0.11639242642725822,
+      "isReference": false
+    },
+    {
+      "e": -5,
+      "effect": -0.001499042651622401,
+      "isReference": false
+    },
+    {
+      "e": -4,
+      "effect": 0.13174435858516467,
+      "isReference": false
+    },
+    {
+      "e": -3,
+      "effect": 0.1355353416793633,
+      "isReference": false
+    },
+    {
+      "e": -2,
+      "effect": 0.0024548151000267056,
+      "isReference": false
+    },
+    {
+      "e": -1,
+      "effect": 0,
+      "isReference": true
+    },
+    {
+      "e": 0,
+      "effect": 1.067553389688009,
+      "isReference": false
+    },
+    {
+      "e": 1,
+      "effect": 1.3334322438194306,
+      "isReference": false
+    },
+    {
+      "e": 2,
+      "effect": 1.5748995837556696,
+      "isReference": false
+    },
+    {
+      "e": 3,
+      "effect": 2.040705363973093,
+      "isReference": false
+    },
+    {
+      "e": 4,
+      "effect": 2.176648634316229,
+      "isReference": false
+    },
+    {
+      "e": 5,
+      "effect": 2.4838214933804856,
+      "isReference": false
+    },
+    {
+      "e": 6,
+      "effect": 2.9611798240836373,
+      "isReference": false
+    },
+    {
+      "e": 7,
+      "effect": 2.8371698973016612,
+      "isReference": false
+    },
+    {
+      "e": 8,
+      "effect": 3.29972691535006,
+      "isReference": false
+    },
+    {
+      "e": 9,
+      "effect": 3.623516369980357,
+      "isReference": false
+    }
+  ],
+  "truth": [
+    {
+      "e": -8,
+      "effect": 0
+    },
+    {
+      "e": -7,
+      "effect": 0
+    },
+    {
+      "e": -6,
+      "effect": 0
+    },
+    {
+      "e": -5,
+      "effect": 0
+    },
+    {
+      "e": -4,
+      "effect": 0
+    },
+    {
+      "e": -3,
+      "effect": 0
+    },
+    {
+      "e": -2,
+      "effect": 0
+    },
+    {
+      "e": -1,
+      "effect": 0
+    },
+    {
+      "e": 0,
+      "effect": 1
+    },
+    {
+      "e": 1,
+      "effect": 1.2999999999999998
+    },
+    {
+      "e": 2,
+      "effect": 1.6
+    },
+    {
+      "e": 3,
+      "effect": 1.9
+    },
+    {
+      "e": 4,
+      "effect": 2.2
+    },
+    {
+      "e": 5,
+      "effect": 2.5
+    },
+    {
+      "e": 6,
+      "effect": 2.8
+    },
+    {
+      "e": 7,
+      "effect": 3.1
+    },
+    {
+      "e": 8,
+      "effect": 3.4
+    },
+    {
+      "e": 9,
+      "effect": 3.6999999999999997
+    }
+  ],
+  "trueOverall": 2.0285714285714267
+}
