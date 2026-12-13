@@ -120,12 +120,12 @@ svg.chart .zero { stroke: #3a4456; stroke-width: 1.5; }
 .mini-h { font: 500 22px/1 var(--mono); color: var(--ink-3); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 18px; }
 .stars-chart { margin-top: auto; }
 .es-wrap { margin-top: 36px; }
-.speed { margin-top: 52px; }
+.speed { margin-top: 36px; }
 .small-note { font: 400 24px/1.4 var(--body); color: var(--ink-3); margin-top: 8px; }
 .next { font: 400 28px/1.4 var(--body); color: var(--ink-2); margin-top: 36px; }
 .next b { color: var(--ink); font-weight: 600; }
 .mlist.two { display: grid; grid-template-columns: 1fr 1fr; column-gap: 44px; margin-top: 40px; }
-.mlist.two .row { padding: 16px 0; }
+.mlist.two .row { padding: 13px 0; }
 .mlist.two .row:nth-child(2) { border-top: 1px solid var(--rule); }
 .mlist.two .name { font-size: 27px; }
 .mlist.two .cite { font-size: 19px; }
@@ -142,3 +142,9 @@ svg.chart .zero { stroke: #3a4456; stroke-width: 1.5; }
 .cards.grid2 .t { font-size: 33px; }
 .cards.grid2 .d { font-size: 24px; }
 .cards.grid2 .tag { display: inline-block; margin: 10px 0 0; vertical-align: 0; }
+.groups { display: flex; flex-direction: column; gap: 22px; margin-top: 40px; }
+.group .gh { font: 500 21px/1 var(--mono); color: var(--accent-ink); text-transform: uppercase; letter-spacing: 0.05em; }
+.group .chips { margin-top: 12px; gap: 9px; }
+.group .chip { font-size: 22px; padding: 10px 15px; }
+pre.api { margin-top: auto; font: 400 22px/1.55 var(--mono); color: var(--ink-2); background: var(--surface); border: 1px solid var(--rule); border-radius: 14px; padding: 18px 24px; }
+pre.api .k { color: var(--ink); } pre.api .s { color: var(--accent-ink); } pre.api .c { color: var(--ink-3); }

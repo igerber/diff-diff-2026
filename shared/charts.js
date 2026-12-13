@@ -92,7 +92,7 @@ export function starsLine(cumulative, opts = {}) {
 /** Horizontal range bars for speedups (low..high x faster). */
 export function speedBars(items, opts = {}) {
   const w = opts.w ?? 904;
-  const rowH = 128, m = { l: 0, r: 30, t: 10, b: 48 };
+  const rowH = 112, m = { l: 0, r: 30, t: 10, b: 48 };
   const h = m.t + rowH * items.length + m.b;
   const maxV = opts.max ?? 60;
   const x = scale(0, maxV, m.l, w - m.r);

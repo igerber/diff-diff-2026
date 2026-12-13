@@ -48,11 +48,11 @@ export function buildCards(stats) {
   const fm = stats.frontier_methods.items;
   cards.push({
     id: "frontier",
-    foot: "Paper years as cited in the diff-diff documentation.",
+    foot: "Methods are the papers' authors'; diff-diff implements them. Years as cited in the docs.",
     html: `
-      <div class="kicker">The frontier, in one place</div>
+      <div class="kicker">Implemented: the frontier</div>
       <h2>${F.frontier} methods from<br>2024-2026 papers.</h2>
-      <p class="lede">The newest DiD methods, together in one Python library.</p>
+      <p class="lede">Implemented from the papers, tested, and available together in one Python library.</p>
       <div class="mlist two">${fm
         .map((m) => `<div class="row"><div><div class="name">${m.name}</div><div class="cite">${shortCite(m.cite)}</div></div><div class="yr">${m.year}</div></div>`)
         .join("")}</div>`,
@@ -63,12 +63,12 @@ export function buildCards(stats) {
     id: "staggered",
     foot: "Simulated staggered rollout; estimates computed with diff-diff.",
     html: `
-      <div class="kicker">Staggered adoption</div>
+      <div class="kicker">Implemented: staggered adoption</div>
       <h2>Your rollout wasn't simultaneous.</h2>
-      <p class="lede">Every true effect here is positive, averaging <b>${F.demo_true}</b>. Naive two-way fixed effects reports <b class="warn">${F.demo_twfe}</b>. Callaway-Sant'Anna recovers the truth.</p>
-      <div class="es-wrap">${eventStudy(flip, { ...esRange, labels: true, w: 904, h: 470, aria: "Event study: true effects, Callaway-Sant'Anna estimates, and naive TWFE" })}
+      <p class="lede">Every true effect here is positive, averaging <b>${F.demo_true}</b>. Naive two-way fixed effects reports <b class="warn">${F.demo_twfe}</b>. Callaway-Sant'Anna, as implemented in diff-diff, recovers the truth.</p>
+      <div class="es-wrap">${eventStudy(flip, { ...esRange, labels: true, w: 904, h: 395, aria: "Event study: true effects, Callaway-Sant'Anna estimates, and naive TWFE" })}
       <div class="legend"><span><i class="dash" style="border-color:var(--truth)"></i>True effect</span><span><i class="dot" style="background:var(--accent)"></i>Callaway-Sant'Anna</span><span><i style="border-color:var(--warn)"></i>Naive TWFE</span></div></div>
-      <p class="also">Also in the staggered toolkit: Sun-Abraham, two-stage DiD, extended TWFE.</p>`,
+      <p class="also">Also implemented, with the same interface: Sun-Abraham, imputation, two-stage, stacked and extended TWFE.</p>`,
   });
 
   // 5 - messy treatment
@@ -76,9 +76,9 @@ export function buildCards(stats) {
     id: "messy",
     foot: null,
     html: `
-      <div class="kicker">Real treatments</div>
+      <div class="kicker">Implemented: real treatments</div>
       <h2>Treatment is messy.</h2>
-      <p class="lede">Policies switch off, effects spill across borders, and eligibility takes more than one rule.</p>
+      <p class="lede">Policies switch off, effects spill across borders, and eligibility takes more than one rule. diff-diff brings the estimators built for each case to Python.</p>
       <div class="cards">
         <div class="card"><div class="q">It switches on and off</div><div class="t">Reversible treatments</div><div class="d">de Chaisemartin &amp; D'Haultfoeuille estimator with dynamic effects and placebos. <span class="c">2020</span></div></div>
         <div class="card"><div class="q">It spills over</div><div class="t">Spillover-aware DiD</div><div class="d">Direct and spillover effects by distance ring, with Conley spatial standard errors. <span class="c">Butts 2021 &middot; Conley 1999</span></div></div>
@@ -91,9 +91,9 @@ export function buildCards(stats) {
     id: "beyond",
     foot: null,
     html: `
-      <div class="kicker">Beyond the canonical design</div>
+      <div class="kicker">Implemented: beyond the canonical design</div>
       <h2>When the standard design isn't enough.</h2>
-      <p class="lede">Few treated units, one treated unit, whole distributions, rich confounding, or a cutoff instead of a rollout.</p>
+      <p class="lede">Few treated units, one treated unit, whole distributions, rich confounding, or a cutoff instead of a rollout. One library, one interface.</p>
       <div class="mlist roomy">
         <div class="row"><div><div class="name">Synthetic DiD</div><div class="cite">Few treated units, weighted controls and periods</div></div><div class="yr">2021</div></div>
         <div class="row"><div><div class="name">Synthetic control</div><div class="cite">One treated unit, with placebo and conformal inference</div></div><div class="yr">2010</div></div>
@@ -108,9 +108,10 @@ export function buildCards(stats) {
     id: "credible",
     foot: null,
     html: `
-      <div class="kicker">Before and after you estimate</div>
+      <div class="kicker">Implemented: credibility checks</div>
       <h2>Is your design credible?</h2>
-      <div class="cards">
+      <p class="lede">The diagnostics the literature recommends, run on any fitted model.</p>
+      <div class="cards grid2">
         <div class="card"><div class="q">How wrong could parallel trends be?</div><div class="t">HonestDiD sensitivity</div><div class="d">Robust intervals and breakdown values. <span class="c">Rambachan &amp; Roth 2023</span></div></div>
         <div class="card"><div class="q">Could my pre-test even see a violation?</div><div class="t">Pre-trends power</div><div class="d">Power and minimum detectable violations. <span class="c">Roth 2022</span></div></div>
         <div class="card"><div class="q">What is TWFE averaging?</div><div class="t">Goodman-Bacon decomposition</div><div class="d">Every 2x2 comparison and its weight. <span class="c">2021</span></div></div>
@@ -123,7 +124,7 @@ export function buildCards(stats) {
     id: "realworld",
     foot: null,
     html: `
-      <div class="kicker">Built for real work</div>
+      <div class="kicker">Built for practitioners</div>
       <h2>Real-world data,<br>real-world outputs.</h2>
       <p class="lede">For the data practitioners actually have, and the people they report to.</p>
       <div class="cards grid2">
@@ -138,10 +139,11 @@ export function buildCards(stats) {
   const sp = stats.speed;
   cards.push({
     id: "trust",
-    foot: "Speed: docs/benchmarks.rst, matched settings vs R. Oracles: reference scripts in the repo.",
+    foot: "Speed: docs/benchmarks.rst, matched settings vs R; the Callaway-Sant'Anna gap grows with data size.",
     html: `
       <div class="kicker">Built to be trusted</div>
-      <h2>Checked against R and Stata.</h2>
+      <h2>Validated against R and Stata.</h2>
+      <p class="lede">Estimators are checked against the established R and Stata packages wherever they exist, and match their estimates.</p>
       <div class="stat-row">
         <div><div class="n">${F.tests}</div><div class="l">tests</div></div>
         <div><div class="n">${F.r_packages}</div><div class="l">R packages + Stata as reference oracles</div></div>
@@ -151,7 +153,7 @@ export function buildCards(stats) {
         { name: "Synthetic DiD", sub: `Rust backend vs R synthdid`, low: sp.sdid.low, high: sp.sdid.high, label: F.sdid_speed },
         { name: "Callaway-Sant'Anna", sub: `vectorized Python vs R did`, low: sp.cs.low, high: sp.cs.high, label: F.cs_speed },
       ])}</div>
-      <p class="small-note">Same estimates as R, to numerical precision. Callaway-Sant'Anna's advantage grows with data size.</p>`,
+      `,
   });
 
   // 10 - thanks
@@ -165,9 +167,31 @@ export function buildCards(stats) {
       <p class="lede">Code merged from ${F.contributors} outside contributors, ${F.ext_issues} issues from the community, and ${F.tutorials} tutorials to learn from.</p>
       <div class="people">${people.map((p) => `<div><span>@</span>${p}</div>`).join("")}</div>
       <p class="also">And thank you to everyone who starred, filed an issue, or shared it with a colleague.</p>
-      <p class="next"><b>Next in 2027:</b> one event-study front door across the staggered estimators, more practitioner tutorials, and broader survey validation.</p>
       <div class="cta"><code>pip install diff-diff</code><div class="u">github.com/igerber/diff-diff</div><div class="u">${SITE_URL}</div></div>`,
   });
+
+  // breadth (overview of the whole library)
+  const groups = [
+    ["Staggered adoption", ["Callaway-Sant'Anna", "Sun-Abraham", "Imputation", "Two-stage", "Stacked", "Efficient DiD", "Extended TWFE", "Rolling-transformation", "Local projections"]],
+    ["Messy treatments", ["Reversible (dCDH)", "Continuous dose", "Heterogeneous adoption", "Duration", "Spillovers", "Triple differences"]],
+    ["Beyond the canonical design", ["Synthetic DiD", "Synthetic control", "TROP", "Changes-in-changes", "Double ML DiD", "Regression discontinuity"]],
+    ["Credibility and design", ["HonestDiD", "Pre-trends power", "Bacon decomposition", "TWFE weights", "Design diagnosis", "Power analysis"]],
+  ];
+  cards.push({
+    id: "breadth",
+    foot: null,
+    html: `
+      <div class="kicker">The whole toolkit</div>
+      <h2>Modern DiD, in one place.</h2>
+      <p class="lede">${F.methods} estimators and diagnostics, one consistent interface, one pip install.</p>
+      <div class="groups">${groups.map(([g, xs]) => `<div class="group"><div class="gh">${g}</div><div class="chips">${xs.map((x) => `<span class="chip">${x}</span>`).join("")}</div></div>`).join("")}</div>
+      <pre class="api"><span class="k">est</span> = CallawaySantAnna()   <span class="c"># or any other estimator</span>
+<span class="k">res</span> = est.fit(df, outcome=<span class="s">"y"</span>, unit=<span class="s">"id"</span>, time=<span class="s">"t"</span>, ...)
+res.summary()</pre>`,
+  });
+
+  const ORDER = ["cover", "headline", "breadth", "trust", "frontier", "staggered", "messy", "beyond", "credible", "realworld", "thanks"];
+  cards.sort((a, b) => ORDER.indexOf(a.id) - ORDER.indexOf(b.id));
 
   return { cards, F };
 }

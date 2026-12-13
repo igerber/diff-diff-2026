@@ -180,7 +180,7 @@ function endPanel() {
     <div class="endlinks">
       <a href="https://github.com/igerber/diff-diff" target="_blank" rel="noopener">Star on GitHub<span>github.com/igerber/diff-diff</span></a>
       <a href="https://diff-diff.readthedocs.io/" target="_blank" rel="noopener">Read the docs and tutorials<span>diff-diff.readthedocs.io</span></a>
-      <a href="out/diff-diff-2026-identified.pdf" download>Download the carousel<span>PDF, 10 slides</span></a>
+      <a href="out/diff-diff-2026-identified.pdf" download>Download the carousel<span>PDF, ${total} slides</span></a>
       <button id="share" type="button">Share this page<span id="share-status">igerber.github.io/diff-diff-2026</span></button>
     </div>
     <pre class="snippet"><span class="k">pip install</span> diff-diff</pre>

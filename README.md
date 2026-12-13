@@ -1,6 +1,6 @@
 # 2026, Identified
 
-Year-in-review for [diff-diff](https://github.com/igerber/diff-diff): a 10-slide LinkedIn
+Year-in-review for [diff-diff](https://github.com/igerber/diff-diff): a 11-slide LinkedIn
 carousel (`out/diff-diff-2026-identified.pdf`) and a tap-through web story with a live
 TWFE vs Callaway-Sant'Anna demo (`index.html`, served by GitHub Pages).
 
