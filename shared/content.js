@@ -23,7 +23,7 @@ export function buildCards(stats) {
     html: `
       <div class="cover-art">${eventStudy({ ...flip, twfe: null }, { ...esRange, faint: true, w: 904, h: 380, aria: "Decorative event study" })}</div>
       <div class="kicker">Year one</div>
-      <h1 class="title">2026,<br><span class="accent">Identified.</span></h1>
+      <h1 class="title">2026<br><span class="accent">Identified.</span></h1>
       <p class="lede">A year of modern Difference-in-Differences, in&nbsp;Python.</p>
       <div class="cover-foot"><code>pip install diff-diff</code><span>Swipe &rarr;</span></div>`,
   });
