@@ -111,21 +111,21 @@ function demoPanel() {
     <div class="d-head">
       <div class="kicker">Try it</div>
       <h2>See the sign flip yourself.</h2>
-      <p>Three cohorts adopt at different times and every true effect is positive. Move the sliders: naive TWFE drifts and can flip sign, while <b>Callaway-Sant'Anna</b> tracks the truth.</p>
+      <p>Every true effect here is positive. Drag the sliders and watch naive TWFE drift, even flip sign, while <b>Callaway-Sant'Anna</b> tracks the truth.</p>
       <div class="presets" role="group" aria-label="Presets">
         <button data-preset="flip">Flip the sign</button>
         <button data-preset="default">Milder rollout</button>
       </div>
+    </div>
+    <div class="d-chart">
       <div class="readout">
         <div><div class="k">True average effect</div><div class="v ok" id="r-true"></div></div>
         <div><div class="k">Naive TWFE estimate</div><div class="v warn" id="r-twfe"></div></div>
       </div>
-    </div>
-    <div class="d-chart">
       <div class="demo-chart" id="demo-chart"></div>
       <div class="legend"><span><i class="dash" style="border-color:var(--truth)"></i>True effect</span><span><i class="dot" style="background:var(--accent)"></i>Callaway-Sant'Anna</span><span><i style="border-color:var(--warn)"></i>Naive TWFE</span></div>
     </div>
-    <div class="sliders d-sliders">${SLIDERS.map((s) => `<label>${s.label}<output id="o-${s.key}"></output><input type="range" id="s-${s.key}" min="${s.min}" max="${s.max}" step="${s.step}"></label>`).join("")}</div>
+    <div class="sliders d-sliders" id="d-sliders"><div class="s-title">Adjust the rollout</div>${SLIDERS.map((s) => `<label>${s.label}<output id="o-${s.key}"></output><input type="range" id="s-${s.key}" min="${s.min}" max="${s.max}" step="${s.step}"></label>`).join("")}</div>
     <div class="d-code">
     <pre class="snippet"><span class="k">pip install</span> diff-diff
 
@@ -137,6 +137,7 @@ res = CallawaySantAnna(control_group=<span class="k">"never_treated"</span>,
 res.aggregate(<span class="k">"event_study"</span>)</pre>
     <p class="note">Illustrative simulation (120 units, 12 periods). These JS estimators match diff-diff's BaconDecomposition TWFE and CallawaySantAnna event study to 1e-14 on the preset panels.</p>
     </div>
+    <div class="cue-wrap"><button class="scroll-cue" id="scroll-cue" type="button">Scroll to adjust the sliders <span aria-hidden="true">&darr;</span></button></div>
   </div>`;
 }
 
@@ -147,7 +148,7 @@ function renderDemo() {
   const sign = (x, d) => (x >= 0 ? "+" : "-") + Math.abs(x).toFixed(d);
   document.getElementById("r-true").textContent = sign(tOverall, 2);
   document.getElementById("r-twfe").textContent = sign(est.twfe, 2);
-  document.getElementById("demo-chart").innerHTML = eventStudy(est, { labels: true, w: 900, h: 560, aria: "Event study for the current simulation" });
+  document.getElementById("demo-chart").innerHTML = eventStudy(est, { labels: true, w: 900, h: innerWidth < 1000 ? 500 : 560, aria: "Event study for the current simulation" });
   for (const sl of SLIDERS) {
     const input = document.getElementById(`s-${sl.key}`);
     input.value = demo[sl.key];
@@ -159,7 +160,12 @@ function renderDemo() {
   }
 }
 
+// hide the mobile scroll cue once the reader has scrolled or touched a slider
+stage.addEventListener("scroll", (e) => {
+  if (e.target.id === "demo-panel" && e.target.scrollTop > 40) e.target.classList.add("scrolled");
+}, true);
 stage.addEventListener("input", (e) => {
+  document.getElementById("demo-panel")?.classList.add("scrolled");
   if (!e.target.id?.startsWith("s-")) return;
   demo = { ...demo, [e.target.id.slice(2)]: Number(e.target.value) };
   renderDemo();
@@ -167,6 +173,12 @@ stage.addEventListener("input", (e) => {
 stage.addEventListener("click", (e) => {
   const b = e.target.closest("[data-preset]");
   if (b) { demo = { ...PRESETS[b.dataset.preset] }; renderDemo(); }
+  if (e.target.closest("#scroll-cue")) {
+    const panel = document.getElementById("demo-panel");
+    const head = panel.querySelector(".d-chart").getBoundingClientRect().height;
+    const top = document.getElementById("d-sliders").getBoundingClientRect().top - panel.getBoundingClientRect().top + panel.scrollTop;
+    panel.scrollTo({ top: top - head - 10, behavior: reduceMotion ? "auto" : "smooth" });
+  }
   const sh = e.target.closest("#share");
   if (sh) share();
 });

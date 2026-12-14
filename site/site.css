@@ -86,3 +86,26 @@ pre.snippet .k { color: var(--accent-ink); }
 /* the demo re-renders on every slider move: no draw-in there */
 .card-wrap.active .demo-chart svg.chart path, .card-wrap.active .demo-chart svg.chart polyline { animation: none; stroke-dashoffset: 0; stroke-dasharray: none; }
 .card-wrap.active .demo-chart svg.chart path[stroke-dasharray="10 9"] { stroke-dasharray: 10 9; }
+/* demo: readout + chart stay in view while the sliders scroll (phone/tablet) */
+.d-chart { display: flex; flex-direction: column; gap: 10px; }
+.s-title { font: 500 12px/1 var(--mono); color: var(--accent-ink); text-transform: uppercase; letter-spacing: 0.06em; grid-column: 1 / -1; }
+.scroll-cue, .cue-wrap { display: none; }
+@media (max-width: 999px) {
+  .panel.demo { grid-template-areas: "head" "chart" "sliders" "code" "cue"; }
+  .panel.demo .d-head { gap: 10px; }
+  .d-chart { position: sticky; top: -22px; z-index: 3; margin: 0 -20px; padding: 10px 20px 10px; background: var(--bg); border-bottom: 1px solid var(--rule); gap: 6px; }
+  .readout .v { font-size: 24px; }
+  .readout > div { padding: 8px 12px; }
+  .panel .legend { font-size: 12px; gap: 12px; flex-wrap: wrap; }
+  .d-sliders { padding-top: 4px; }
+  .cue-wrap { display: flex; grid-area: cue; position: sticky; bottom: -24px; z-index: 4; margin: -64px -20px -24px; padding: 40px 0 18px; justify-content: center; background: linear-gradient(to bottom, rgba(10,13,19,0), var(--bg) 55%); pointer-events: none; transition: opacity 0.25s; }
+  .scroll-cue { pointer-events: auto; display: inline-flex; gap: 8px; align-items: center; font: 500 13px/1 var(--mono); color: #04110f; background: var(--accent); border: 0; border-radius: 999px; padding: 11px 16px; box-shadow: 0 6px 24px rgba(0,0,0,0.6); cursor: pointer; }
+  .scroll-cue span { display: inline-block; animation: nudge 1.4s ease-in-out infinite; }
+  .panel.demo.scrolled .cue-wrap { opacity: 0; }
+  .panel.demo.scrolled .scroll-cue { pointer-events: none; }
+  .panel .legend { font-size: 11px; gap: 10px; flex-wrap: nowrap; white-space: nowrap; }
+  .panel .legend i { width: 14px; }
+}
+@keyframes nudge { 0%, 100% { transform: translateY(-2px); } 50% { transform: translateY(3px); } }
+@media (prefers-reduced-motion: reduce) { .scroll-cue span { animation: none; } }
+@media (min-width: 1000px) { .demo-chart svg { max-height: 44vh; } }
